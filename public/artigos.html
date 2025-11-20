@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Artigos - TV Siguinha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Artigos</h1>
+    <nav>
+      <a href="visualizacao.html">Início</a>
+      <a href="forum.html">Fórum</a>
+      <a href="perfil.html">Meu Perfil</a>
+      <a href="index.html" onclick="localStorage.removeItem('usuarioLogado'); localStorage.removeItem('tipoUsuario')">Sair</a>
+    </nav>
+  </header>
+
+  <main>
+  <form id="formArtigo">
+    <input id="tituloArtigo" placeholder="Título do artigo" required />
+    <textarea id="conteudoArtigo" placeholder="Conteúdo..." required></textarea>
+    <button type="submit">Publicar Artigo</button>
+  </form>
+
+  <h2>Artigos Publicados</h2>
+  <div id="listaArtigos"></div>
+</main>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Meu Perfil - TV Siguinha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Meu Perfil</h1>
+    <nav>
+      <a href="visualizacao.html">Início</a>
+      <a href="forum.html">Fórum</a>
+      <a href="index.html" onclick="localStorage.removeItem('usuarioLogado'); localStorage.removeItem('tipoUsuario')">Sair</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="perfil-card">
+      <h2>Informações do Usuário</h2>
+
+      <p><strong>Nome:</strong> <span id="pNome"></span></p>
+      <p><strong>Idade:</strong> <span id="pIdade"></span></p>
+      <p><strong>Localização:</strong> <span id="pLocal"></span></p>
+      <p><strong>Interesses:</strong> <span id="pInteresses"></span></p>
+      <p><strong>Tipo de Conta:</strong> <span id="pTipo"></span></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

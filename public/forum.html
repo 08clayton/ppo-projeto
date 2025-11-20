@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fórum - TV Siguinha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Fórum</h1>
+    <nav>
+      <a href="visualizacao.html">Início</a>
+      <a href="perfil.html">Meu Perfil</a>
+      <a href="index.html" onclick="localStorage.removeItem('usuarioLogado'); localStorage.removeItem('tipoUsuario')">Sair</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="formTopico">
+      <input id="tituloTopico" placeholder="Título do tópico" required />
+      <textarea id="descricaoTopico" placeholder="Descrição" required></textarea>
+      <button type="submit">Criar Tópico</button>
+    </form>
+
+    <div id="listaTopicos"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

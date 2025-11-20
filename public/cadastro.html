@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cadastro - TV Siguinha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>TV Siguinha</h1>
+  </header>
+
+  <form id="cadastroForm">
+    <h2>Cadastrar</h2>
+
+    <input id="usuarioCadastro" placeholder="Usuário" required />
+    <input id="senhaCadastro" type="password" placeholder="Senha" required />
+    <input id="idade" type="number" placeholder="Idade" required />
+    <input id="localizacao" placeholder="Localização" required />
+    <input id="interesses" placeholder="Interesses" required />
+
+    <select id="tipoConta" required>
+      <option value="usuario">Usuário</option>
+      <option value="admin">Administrador</option>
+    </select>
+
+    <div id="divSenhaEspecial" style="display:none;">
+      <input id="senhaEspecial" type="password" placeholder="Senha especial (admins)" />
+    </div>
+
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <a href="index.html">Voltar ao Login</a>
+
+  <script>
+    // mostra/esconde campo senha mestre
+    document.getElementById("tipoConta").addEventListener("change", () => {
+      const tipo = document.getElementById("tipoConta").value;
+      document.getElementById("divSenhaEspecial").style.display =
+        tipo === "admin" ? "block" : "none";
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+/* ======================== */
+/* ESTILO GERAL            */
+/* ======================== */
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Inter", "Poppins", Arial, sans-serif; }
+body { background: #f4f7fa; color: #222; padding: 20px; }
+
+/* header */
+header { background: linear-gradient(90deg,#0f8b81,#118a7e); color: #fff; padding: 14px 18px; border-radius: 10px; display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; }
+header h1 { font-size:20px; }
+nav a { color:#fff; margin-left:12px; text-decoration:none; font-weight:600; }
+nav a:hover { opacity:0.9; }
+
+/* containers (form & main) */
+.container, form { max-width:900px; margin: 0 auto; }
+
+/* forms (login/cadastro) */
+form { background: #fff; padding:22px; border-radius:12px; box-shadow: 0 6px 20px rgba(16,24,40,0.08); display:flex; flex-direction:column; gap:12px; }
+form h2 { text-align:center; color:#0f766e; margin-bottom:6px; }
+
+input, textarea, select, button {
+  font-size:15px;
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #e2e8f0;
+  outline:none;
+}
+
+input:focus, textarea:focus, select:focus { border-color:#0f8b81; box-shadow: 0 6px 18px rgba(15,139,129,0.06); }
+
+button { background:#0f8b81; color:#fff; border:none; cursor:pointer; font-weight:700; }
+button:hover { background:#0c6f66; }
+
+/* small link below form */
+form + a { display:block; text-align:center; margin-top:10px; color:#0f8b81; text-decoration:none; }
+
+/* main/articles */
+main { max-width:1000px; margin: 0 auto; }
+.artigo {
+  background:#fff; padding:18px; border-left:6px solid #0f8b81; border-radius:10px; box-shadow: 0 6px 18px rgba(16,24,40,0.04); margin-bottom:16px;
+}
+
+/* forum */
+#formTopico { background:#fff; padding:18px; border-radius:10px; margin-bottom:18px; box-shadow: 0 6px 18px rgba(16,24,40,0.04); }
+#listaTopicos { max-width:1000px; margin: 0 auto; }
+.topico { background:#fff; border-radius:10px; padding:14px; margin-bottom:14px; box-shadow: 0 6px 18px rgba(16,24,40,0.04); border-left:6px solid #0f8b81; }
+.topico h3 { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.topico small { color:#6b7280; display:block; margin-top:6px; }
+.comentarios { margin-top:12px; }
+.comentarios-lista p { background:#f8fafc; padding:10px; border-radius:8px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+
+/* perfil */
+.perfil-card { background:#fff; padding:18px; border-radius:12px; max-width:700px; margin: 0 auto; box-shadow: 0 6px 20px rgba(16,24,40,0.04); }
+.perfil-card p { margin:10px 0; font-size:16px; }
+
+/* admin button */
+.btn-danger { background:#e11d48; color:#fff; border:none; padding:6px 10px; border-radius:8px; cursor:pointer; margin-left:8px; }
+.btn-danger:hover { background:#b91c1c; }
+
+/* responsive */
+@media (max-width:720px) {
+  header { flex-direction:column; gap:8px; text-align:center; }
+  form { margin: 16px; }
+  .topico h3 { flex-direction:column; align-items:flex-start; gap:6px; }
+}
